@@ -1,0 +1,91 @@
+{
+  "entities": {
+    "coas": {
+      "title": "Chart of Accounts",
+      "description": "Master COA PSAK 409",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "kodeAkun": { "type": "string" },
+        "namaAkun": { "type": "string" },
+        "kelompokDana": { "type": "string" },
+        "kategori": { "type": "string" },
+        "posisiLaporan": { "type": "string" },
+        "posisiNormal": { "type": "string" },
+        "saldoAwal": { "type": "number" },
+        "saldoSaatIni": { "type": "number" }
+      },
+      "required": ["kodeAkun", "namaAkun", "kelompokDana"]
+    },
+    "transaksis": {
+      "title": "Transaksi",
+      "description": "Catatan transaksi ZIS",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "noTransaksi": { "type": "string" },
+        "tanggal": { "type": "string" },
+        "tipeTransaksi": { "type": "string" },
+        "kelompokDana": { "type": "string" },
+        "jumlah": { "type": "number" },
+        "hakAmilNominal": { "type": "number" },
+        "keterangan": { "type": "string" },
+        "statusApproval": { "type": "string" },
+        "pembuatUser": { "type": "string" }
+      },
+      "required": ["noTransaksi", "jumlah", "kelompokDana"]
+    },
+    "jurnals": {
+      "title": "Jurnal",
+      "description": "Jurnal Double-Entry",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "noJurnal": { "type": "string" },
+        "tanggal": { "type": "string" },
+        "keterangan": { "type": "string" },
+        "totalDebit": { "type": "number" },
+        "totalKredit": { "type": "number" },
+        "isBalanced": { "type": "boolean" }
+      },
+      "required": ["noJurnal", "totalDebit", "totalKredit"]
+    },
+    "muzakis": {
+      "title": "Muzaki",
+      "description": "Data Muzaki",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "kodeMuzaki": { "type": "string" },
+        "nama": { "type": "string" },
+        "tipe": { "type": "string" }
+      },
+      "required": ["nama"]
+    },
+    "mustahiks": {
+      "title": "Mustahik",
+      "description": "Data Mustahik",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "kodeMustahik": { "type": "string" },
+        "nama": { "type": "string" },
+        "asnaf": { "type": "string" }
+      },
+      "required": ["nama"]
+    },
+    "audit_logs": {
+      "title": "Audit Logs",
+      "description": "Rekam jejak audit",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "username": { "type": "string" },
+        "aksi": { "type": "string" },
+        "detail": { "type": "string" }
+      },
+      "required": ["timestamp", "username", "aksi"]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Informasi Akuntansi Zakat (PSAK 409)",
+  "description": "Sistem Informasi Akuntansi Zakat, Infak, dan Sedekah berbasis PSAK 409 & Tata Kelola Keuangan BAZNAS dengan integrasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
